@@ -105,6 +105,10 @@ h1 span { display: block; }
 .footer-meta { min-height: 48px; padding-block: 14px; display: flex; align-items: center; border-top: 1px solid rgba(255,255,255,.14); }
 .footer-meta p { color: rgba(255,255,255,.72); font-size: 12px; }
 
+@media (min-width: 1041px) {
+  .app-card--upcoming { grid-column: 1 / -1; }
+}
+
 @media (max-width: 1040px) {
   .intro-grid { grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr); gap: 40px; }
   .app-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
